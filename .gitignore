@@ -1,0 +1,7 @@
+node_modules/
+.next/
+out/
+.netlify/*
+!.netlify/results.md
+*.log
+.env*
