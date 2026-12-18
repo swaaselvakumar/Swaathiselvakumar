@@ -1,9 +1,7 @@
 "use client";
 import Hero from "./components/Hero";
-import {useBlobity }from "blobity";
 import { useEffect } from "react";
 import PreLoader from "./components/PreLoader/PreLoader";
-import { initialBlobityOptions } from "./lib/BlobityConfig";
 import NavBar from "./components/NavBar";
 
 import dynamic from "next/dynamic";
