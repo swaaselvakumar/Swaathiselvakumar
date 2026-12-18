@@ -10,7 +10,7 @@
   },
   "dependencies": {
     "@vercel/analytics": "^0.1.11",
-    "blobity": "^0.2.3",
+  
     "eslint": "8.35.0",
     "eslint-config-next": "^13.5.11",
     "framer-motion": "^10.6.1",
