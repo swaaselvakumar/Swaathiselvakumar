@@ -1,0 +1,95 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  h1 {
+    @apply text-4xl font-bold;
+  }
+  h2 {
+    @apply text-3xl font-bold;
+  }
+  h3 {
+    @apply text-2xl font-bold;
+  }
+  h4 {
+    @apply text-xl font-semibold;
+  }
+  h5 {
+    @apply text-lg font-semibold;
+  }
+  h6 {
+    @apply text-sm font-semibold;
+  }
+}
+
+html,
+body {
+  overscroll-behavior: none;
+  scroll-behavior: smooth;
+  overflow-x: hidden;
+  background-color: #0e1016;
+  color: #e4ded7;
+}
+
+/* Animated connectors for the project flow diagrams */
+.flow-line {
+  background: rgba(255, 255, 255, 0.18);
+}
+.flow-dot {
+  position: absolute;
+  width: 7px;
+  height: 7px;
+  border-radius: 9999px;
+}
+.flow-dot-x {
+  top: -3px;
+  left: 0;
+  animation: flow-x 1.8s linear infinite;
+}
+.flow-dot-y {
+  left: -3px;
+  top: 0;
+  animation: flow-y 1.8s linear infinite;
+}
+@keyframes flow-x {
+  from {
+    transform: translateX(0);
+    opacity: 0;
+  }
+  15% {
+    opacity: 1;
+  }
+  85% {
+    opacity: 1;
+  }
+  to {
+    transform: translateX(2.5rem);
+    opacity: 0;
+  }
+}
+@keyframes flow-y {
+  from {
+    transform: translateY(0);
+    opacity: 0;
+  }
+  15% {
+    opacity: 1;
+  }
+  85% {
+    opacity: 1;
+  }
+  to {
+    transform: translateY(2.25rem);
+    opacity: 0;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  .flow-dot {
+    animation: none;
+    opacity: 1;
+  }
+}
